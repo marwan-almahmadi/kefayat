@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>المتممات المجرورة تفاعلي</title>
+<meta name="claude:search" content="نشاط تفاعلي في درس المتممات المجرورة للصف الأول الثانوي. يضبط الطالب ست جمل ويعلل العلامة، ثم يكتشف أربعة أخطاء في خبر، ثم يكتب جملتين، ويخرج بورقة عمل محلولة للطباعة. ورقة عمل تفاعلية أو اختبار قصير باللون الأخضر الداكن.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--g:#0b4f4a;--g2:#0b5f5a;--gold:#e9b949;--ink:#14302e;--soft:#fbf1d9;--line:#b9cbc8;--red:#a32a22}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,.say{font-family:"El Messiri","IBM Plex Sans Arabic",serif;font-weight:700;margin:0}
+.in{max-width:760px;margin:auto;padding-inline:18px}
+button,input,textarea{font:inherit;color:inherit}
+button{min-height:50px;border-radius:10px;border:1.5px solid var(--line);background:#fff;padding:8px 14px;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{body>*{display:none!important}body>#paper{display:block!important}@page{size:A4;margin:0}}
+</style></head><body>
+<style>
+header{background:var(--g);color:#fff;padding-block:18px 14px}
+header .in{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+h1{font-size:30px;line-height:1.3}
+header p{margin:0;font-size:14px;color:#d5e6e3}
+#bar{display:flex;width:100%;gap:5px;margin-top:12px}
+#bar i{flex:1;height:7px;border-radius:4px;background:#2f706a}
+#bar i.on{background:var(--gold)}
+#stage{margin-top:-1px;background:var(--g);color:#fff;padding-block:26px 34px;text-align:center}
+.say{font-size:clamp(27px,7.4vw,44px);line-height:1.9}
+.say b{color:var(--gold);border-bottom:3px dashed var(--gold);padding-inline:4px;white-space:nowrap}
+.say b.ok{border-bottom-style:solid}
+#stage p{margin:0;color:#d5e6e3}
+</style>
+<header><div class="in"><h1>المتممات المجرورة</h1><p>دليل الطالب • الدرس ١ • ص ٤–٥</p></div>
+<div class="in"><div id="bar" role="progressbar" aria-label="التقدم"></div></div></header>
+<div id="stage"><div class="in"><div class="say" id="say"></div><p id="sub"></p></div></div>
+<style>
+main{padding-block:22px 40px}
+h2{font-size:21px;margin-bottom:10px;line-height:1.5}
+.opt{display:grid;gap:9px;margin-bottom:20px}
+#signs{grid-template-columns:repeat(3,minmax(0,1fr))}
+#why{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:480px){#why{grid-template-columns:minmax(0,1fr)}}
+.opt button[aria-pressed=true]{background:var(--soft);border:2px solid #a87a10;font-weight:700}
+.opt button.good{background:#dcefe9;border:2px solid var(--g2);font-weight:700}
+.opt button.bad{background:#fae3e0;border:2px solid var(--red)}
+.go{width:100%;background:var(--g2);color:#fff;border:0;font-weight:700;font-size:18px}
+.go:disabled{background:#e1e9e8;color:#5d7270;cursor:default}
+#msg{min-height:30px;margin:0 0 14px;font-weight:600}
+#msg:empty{min-height:0;margin:0}
+#news{font-size:22px;line-height:2.5;margin:0 0 16px}
+#news button{min-height:44px;padding:0 5px;border:0;border-radius:7px;background:none;line-height:1.7;font-weight:500}
+#news button[aria-pressed=true]{background:var(--soft);box-shadow:inset 0 -3px #a87a10}
+#news .good{background:#dcefe9!important;box-shadow:inset 0 -3px var(--g2)!important}
+#news .bad{background:#fae3e0!important;box-shadow:inset 0 -3px var(--red)!important}
+#news .miss{box-shadow:inset 0 0 0 2px var(--red)}
+#fix{padding:0;margin:0 0 18px;list-style:none}
+#fix li{padding:9px 0;border-bottom:1px solid var(--line)}
+textarea,input{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:11px 13px;background:#fff}
+label{display:block;font-weight:600;margin-bottom:14px}
+.two{display:grid;grid-template-columns:2fr 1fr;gap:12px}
+#paper img,#shot img{width:100%;display:block;border:1px solid var(--line);-webkit-touch-callout:default}
+#shot{margin:16px 0}
+#how{background:var(--soft);padding:12px 16px;border-radius:10px;margin:0 0 14px;font-weight:600}
+#again{width:100%;margin-top:12px}
+small{display:block;margin-top:14px;font-size:14px;color:#46605d;text-align:center}
+@media print{#paper img{border:0;width:210mm;height:296mm}}
+</style>
+<main class="in">
+<section id="A"><h2>ما علامة الجر؟</h2><div class="opt" id="signs"></div><h2>ما سبب هذه العلامة؟</h2><div class="opt" id="why"></div></section>
+<section id="B" hidden><p id="news"></p><ul id="fix"></ul></section>
+<section id="C" hidden><label>الجملة الأولى: «حدائق» مجرورة بالفتحة<textarea id="w1" rows="3" maxlength="140"></textarea></label><label>الجملة الثانية: «حدائق» مجرورة بالكسرة<textarea id="w2" rows="3" maxlength="140"></textarea></label></section>
+<section id="D" hidden><div class="two"><label>الاسم<input id="nm" maxlength="50" autocomplete="off"></label><label>الفصل<input id="cl" maxlength="12" autocomplete="off"></label></div>
+<p id="how"></p><button class="go" id="print" hidden>طباعة الورقة</button><button class="go" id="save" hidden>حفظ الورقة</button><div id="shot"></div></section>
+<p id="msg" role="status"></p>
+<button class="go" id="go" disabled>تحقق</button>
+<button id="again" hidden>حل جديد</button>
+<small>لا يُرسَل اسمك ولا حلك إلى أحد.</small>
+</main>
+<div id="paper" hidden></div>
+<script>
+{
+const $=i=>document.getElementById(i),ar=n=>String(n).replace('.','٫').replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const SG=['الكسرة','الفتحة','الياء'];
+const WH=['ممنوع من الصرف، بلا «أل» ولا إضافة','ممنوع من الصرف، وقد أُضيف','ممنوع من الصرف، ودخلته «أل»','جمع مذكر سالم'];
+// before, bare word, after, [forms], sign, reason, hint, explanation
+const Q=[
+['تنقّل الزوّارُ بين','معالم','تاريخيةٍ.',['معالمِ','معالمَ','معالمي'],1,0,'تأمل وزن الكلمة: هل تقبل التنوين؟','صيغة منتهى الجموع، لم تُضَف ولم تدخلها «أل».'],
+['وقفنا على','معالم','المدينةِ.',['معالمِ','معالمَ','معالمي'],0,1,'انظر إلى الكلمة التي بعدها: ما علاقتها بها؟','أُضيفت إلى «المدينة»، فجُرّت بالكسرة.'],
+['سافر الوفدُ من','جدة','إلى الرياضِ.',['جدةِ','جدةَ','جدتي'],1,0,'أهي اسم عام أم علم على مدينة؟','علم مؤنث، لم يُضَف ولم تدخله «أل».'],
+['بحثتُ في','المصادر','الموثوقةِ.',['المصادرِ','المصادرَ','المصادري'],0,2,'انظر إلى أول الكلمة.','دخلته «أل»، فجُرّ بالكسرة.'],
+['سلّمتُ على','معلّمون','مخلصينَ.',['معلّمونِ','معلّمونَ','معلّمينَ'],2,3,'ما نوع هذا الجمع؟ وبم يُرفع؟','يُرفع بالواو، ويُنصب ويُجر بالياء.'],
+['أُعجب الحكَمُ','بأفضل','مشروعٍ.',['بأفضلِ','بأفضلَ','بأفضلي'],0,1,'وزنها «أفعل»، فماذا جاء بعدها؟','أُضيفت إلى «مشروع»، فجُرّت بالكسرة.']];
+const N='زار|طلابُ|المدرسةِ|مواقعَ|أثريةً|في|مدينةِ|مكةِ|المكرمةِ،|وتنقّلوا|بين|مساجدٍ|قديمةٍ،|ثم|استمعوا|إلى|مرشدينَ|المتحفِ،|وكتبوا|ما|شاهدوه|في|دفاترَ|الرحلةِ.'.split('|');
+const E={7:['مكةِ','مكةَ','علم مؤنث ممنوع من الصرف.'],11:['مساجدٍ','مساجدَ','ممنوع من الصرف؛ فلا يُنوّن، ويُجر بالفتحة.'],16:['مرشدينَ المتحفِ','مرشدي المتحفِ','تُحذف نون جمع المذكر السالم عند الإضافة.'],22:['دفاترَ الرحلةِ','دفاترِ الرحلةِ','ممنوع من الصرف أُضيف، فيُجر بالكسرة.']};
+const KEY='kf-jar-1',fresh=()=>({s:0,a:Q.map(()=>({g:null,r:null,t:0,p:0,d:0,f:null})),n:[],nd:0,w1:'',w2:'',nm:'',cl:''});
+let S=fresh();
+const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}window.claude?.hot?.snapshot?.(()=>S)};
+const score=()=>S.a.reduce((x,o)=>x+o.p,0)+S.n.filter(i=>E[i]).length;
+const say=(m,c)=>{$('msg').textContent=m;$('msg').style.color=c||''};
+const btn=(box,list,cur,right,done,pick)=>{box.replaceChildren(...list.map((t,i)=>{const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-pressed',cur===i);b.disabled=done;if(done){if(i===right)b.className='good';else if(i===cur)b.className='bad'}b.onclick=()=>pick(i);return b}))};
+function show(){
+ const s=S.s;$('bar').innerHTML=Array.from({length:9},(_,i)=>`<i class="${i<=s?'on':''}"></i>`).join('');
+ $('A').hidden=s>5;$('B').hidden=s!==6;$('C').hidden=s!==7;$('D').hidden=s!==8;$('go').hidden=s===8;$('again').hidden=s!==8;say('');
+ const go=$('go');
+ if(s<6){const q=Q[s],o=S.a[s];$('say').innerHTML=`${q[0]} <b class="${o.d?'ok':''}">${o.g==null?q[1]:q[3][o.d?q[4]:o.g]}</b> ${q[2]}`;$('sub').textContent='الجملة '+ar(s+1)+' من ٦';
+  const pick=k=>i=>{o[k]=i;keep();show()};btn($('signs'),SG,o.g,q[4],!!o.d,pick('g'));btn($('why'),WH,o.r,q[5],!!o.d,pick('r'));
+  go.textContent=o.d?'التالي':'تحقق';go.disabled=!o.d&&(o.g==null||o.r==null);
+  if(o.d)say((o.p===1?'أحسنت. ':o.p?'صحيح في المحاولة الثانية. ':'الصواب: ')+q[7],o.p?'#0b5f5a':'#a32a22')}
+ else if(s===6){$('say').textContent='دقّق الخبر';$('sub').textContent='في الخبر أربعة أخطاء. اخترها ثم تحقق.';
+  $('news').replaceChildren(...N.flatMap((t,i)=>{const b=document.createElement('button');b.textContent=t;const on=S.n.includes(i);b.setAttribute('aria-pressed',on);b.disabled=!!S.nd;if(S.nd){if(on)b.className=E[i]?'good':'bad';else if(E[i])b.className='miss'}
+   b.onclick=()=>{S.n=on?S.n.filter(x=>x!==i):S.n.length<4?[...S.n,i]:S.n;keep();show()};return[b,' ']}));
+  $('fix').innerHTML=S.nd?Object.values(E).map(e=>`<li>${e[0]} ← <b>${e[1]}</b><br>${e[2]}</li>`).join(''):'';
+  go.textContent=S.nd?'التالي':'تحقق ('+ar(S.n.length)+' من ٤)';go.disabled=!S.nd&&S.n.length<4;
+  if(S.nd)say('اكتشفت '+ar(S.n.filter(i=>E[i]).length)+' من ٤')}
+ else if(s===7){$('say').textContent='صِف مكانًا تحبه';$('sub').textContent='في جملتين، تستعمل فيهما كلمة «حدائق».';go.textContent='أخرج ورقتي';ready()}
+ else{$('say').textContent=ar(score())+' من ١٠';$('sub').textContent='اكتب اسمك وفصلك ليظهرا في ورقتك.';sheet()}
+}
+const ready=()=>{$('go').disabled=!(S.w1.trim()&&S.w2.trim())};
+$('go').onclick=()=>{const s=S.s;
+ if(s<6){const q=Q[s],o=S.a[s];if(o.d)S.s++;else{const a=o.g===q[4],b=o.r===q[5];o.t++;if(o.t===1)o.f=[o.g,o.r];
+   if(a&&b){o.p=o.t===1?1:.5;o.d=1}else if(o.t>1)o.d=1;else{keep();say(a?'العلامة صحيحة، راجع السبب.':b?'السبب صحيح، راجع العلامة.':q[6],'#a32a22');return}}}
+ else if(s===6){if(S.nd)S.s++;else S.nd=1}else S.s++;
+ const next=S.s!==s;keep();show();if(next)scrollTo(0,0)};
+for(const i of['w1','w2','nm','cl'])$(i).oninput=e=>{S[i]=e.target.value;keep();S.s===7?ready():(clearTimeout(sheet.t),sheet.t=setTimeout(sheet,350))};
+$('again').onclick=()=>{const n=S.nm,c=S.cl;S=fresh();S.nm=n;S.cl=c;fill();keep();show();scrollTo(0,0)};
+const fill=()=>['w1','w2','nm','cl'].forEach(i=>$(i).value=S[i]);
+let blob=null;
+async function sheet(){
+ try{await Promise.all(['700 40px "El Messiri"','500 26px "IBM Plex Sans Arabic"','700 26px "IBM Plex Sans Arabic"'].map(f=>document.fonts.load(f,'مَا١')))}catch(e){}
+ const c=document.createElement('canvas');c.width=1654;c.height=2339;const x=c.getContext('2d');x.scale(1654/1240,1654/1240);x.fillStyle='#fff';x.fillRect(0,0,1240,1754);x.direction='rtl';x.textBaseline='middle';
+ const R=1160,L=80,P='"IBM Plex Sans Arabic",Tahoma,sans-serif',M='"El Messiri",'+P;
+ const T=(t,X,Y,z=25,w=500,col='#14302e',al='right',f=P,mw)=>{x.font=`${w} ${z}px ${f}`;x.fillStyle=col;x.textAlign=al;x.fillText(t,X,Y,mw)};
+ const ln=(Y,a=L,b=R,col='#9db5b1',w=1.5)=>{x.strokeStyle=col;x.lineWidth=w;x.beginPath();x.moveTo(a,Y);x.lineTo(b,Y);x.stroke()};
+ const H=(t,Y)=>{T(t,R,Y,31,700,'#0b4f4a','right',M);ln(Y+30,L,R,'#0b5f5a',2.5)};
+ x.fillStyle='#0b4f4a';x.fillRect(0,0,1240,150);T('المتممات المجرورة',R,62,46,700,'#fff','right',M);T('الكفايات اللغوية ١-٢ • دليل الطالب ص ٤–٥',R,113,23,500,'#fff');
+ T(ar(score())+' من ١٠',L,76,44,700,'#e9b949','left',M);
+ T('الاسم: '+(S.nm.trim()||'..............................................'),R,196,27,600,undefined,'right',P,560);T('الفصل: '+(S.cl.trim()||'..............'),560,196,27,600,undefined,'right',P,230);
+ let d='';try{d=new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura-nu-arab',{day:'numeric',month:'long',year:'numeric'}).format(new Date())}catch(e){}T(d,L,196,24,500,undefined,'left');
+ H('أولًا: علامة الجر وسببها',262);let y=330;
+ Q.forEach((q,i)=>{const o=S.a[i],f=o.f||[q[4],q[5]];T(ar(i+1)+'. '+q[0]+' '+q[3][q[4]]+' '+q[2],R,y,28,700);T(o.p===1?'صحيح':o.p?'صحيح في الثانية':'يُراجَع',L,y,24,700,o.p===1?'#0b5f5a':o.p?'#80590a':'#a32a22','left');
+  T(SG[q[4]]+'؛ '+q[7],R-34,y+40,24);if(o.p<1)T('محاولتي الأولى: '+SG[f[0]]+'، '+WH[f[1]],R-34,y+76,22,500,'#80590a');ln(y+(o.p<1?104:70),L,R,'#d3dfdd');y+=o.p<1?136:102});
+ // six rows at most 816px tall
+ y+=12;H('ثانيًا: تصحيح الخبر',y);y+=62;const es=Object.entries(E);
+ es.forEach(([i,e],k)=>{const cx=k%2?600:R,yy=y+(k>>1)*66;const hit=S.n.includes(+i);T((hit?'✓ ':'✗ ')+e[0]+' ← '+e[1],cx,yy,25,700,hit?'#0b5f5a':'#a32a22','right',P,520)});y+=132;
+ H('ثالثًا: كتابتي',y+4);y+=62;
+ const wrap=(t,Y)=>{x.font=`500 26px ${P}`;let l='',o=[];for(let w of t.replace(/\s+/g,' ').trim().split(' ')){while(x.measureText(w).width>1040){let k=w.length;while(x.measureText(w.slice(0,k)).width>1040)k--;if(l){o.push(l);l=''}o.push(w.slice(0,k));w=w.slice(k)}if(l&&x.measureText(l+' '+w).width>1040){o.push(l);l=w}else l=l?l+' '+w:w}o.push(l);o.slice(0,2).forEach((q,i)=>T(q,R-34,Y+i*40,26));return Y+Math.min(2,o.length)*40+14};
+ T('١.',R,y,26,700);y=wrap(S.w1,y);T('٢.',R,y,26,700);y=wrap(S.w2,y);
+ T('ملاحظة المعلم:',R,1650,25,700,'#0b4f4a');x.setLineDash([3,6]);ln(1660,L,985,'#46605d',2);x.setLineDash([]);
+ T('إعداد المعلم: مروان محمد المحمادي',620,1716,21,600,'#46605d','center');
+ const u=c.toDataURL('image/png'),im=new Image;im.src=u;im.alt='ورقة العمل محلولة، الدرجة '+ar(score())+' من ١٠';$('shot').replaceChildren(im);$('paper').replaceChildren(im.cloneNode());
+ c.toBlob(b=>blob=b,'image/png');
+}
+const alone=(()=>{try{return self===top}catch(e){return false}})();
+$('print').hidden=!alone;$('print').onclick=()=>print();
+$('how').textContent=alone?'اطبع ورقتك أو احفظها PDF من نافذة الطباعة.':'اضغط على الورقة ضغطة مطولة، ثم احفظها في الصور، واطبعها منها.';
+if(!alone&&window.claude?.use)claude.use('downloads').then(d=>{if(!d)return;$('save').hidden=false;$('save').onclick=async()=>{try{if(blob)await d.save({filename:'ورقة المتممات المجرورة.png',data:blob})}catch(e){}}});
+const start=d=>{let v=d&&d.a?d:null;if(!v)try{v=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(v&&v.a?.length===6)S={...fresh(),...v};fill();show()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}
+</script></body></html>
